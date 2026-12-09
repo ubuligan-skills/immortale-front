@@ -1,3 +1,5 @@
+![Immortale Front: agent skills for frontend architecture, performance, accessibility, testing, security, async resilience and AI chat UI](assets/banner.jpeg)
+
 # Immortale Front
 
 Agent skills for building, reviewing and deciding on web frontends. Framework-neutral, instruction-only and self-contained: no scripts, no external services and no links to follow.
